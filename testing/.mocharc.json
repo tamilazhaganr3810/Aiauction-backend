@@ -1,0 +1,13 @@
+{
+  "timeout": 30000,
+  "reporter": "mochawesome",
+  "reporter-options": {
+    "reportDir": "reports/html",
+    "reportFilename": "test-report",
+    "quiet": true,
+    "overwrite": true,
+    "html": true,
+    "json": true
+  },
+  "exit": true
+}

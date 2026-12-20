@@ -1,0 +1,12 @@
+node_modules/
+.env
+reports/html/*
+reports/json/*
+reports/junit/*
+reports/excel/*
+reports/logs/*
+reports/performance/*
+reports/security/*
+reports/screenshots/web/*
+reports/screenshots/android/*
+!reports/**/.gitkeep

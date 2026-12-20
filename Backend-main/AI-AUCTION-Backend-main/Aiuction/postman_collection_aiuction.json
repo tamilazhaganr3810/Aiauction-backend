@@ -1,0 +1,291 @@
+{
+  "info": {
+    "name": "AIuction API Collection",
+    "description": "Postman collection for AIuction app - user & admin endpoints",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "User Register",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"John Doe\",\n  \"email\": \"john@example.com\",\n  \"password\": \"password123\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost/Aiuction/api/register_user.php",
+          "protocol": "http",
+          "host": ["localhost"],
+          "path": ["Aiuction", "api", "register_user.php"]
+        }
+      }
+    },
+    {
+      "name": "User Login",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"user@example.com\",\n  \"password\": \"user123\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost/Aiuction/api/user_login.php",
+          "protocol": "http",
+          "host": ["localhost"],
+          "path": ["Aiuction", "api", "user_login.php"]
+        }
+      }
+    },
+    {
+      "name": "Admin Login",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"admin@example.com\",\n  \"password\": \"admin123\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost/Aiuction/api/user_login.php",
+          "protocol": "http",
+          "host": ["localhost"],
+          "path": ["Aiuction", "api", "user_login.php"]
+        }
+      }
+    },
+    {
+      "name": "Get Auctions (User - All)",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost/Aiuction/api/get_auctions.php?limit=50&offset=0",
+          "protocol": "http",
+          "host": ["localhost"],
+          "path": ["Aiuction", "api", "get_auctions.php"],
+          "query": [
+            {
+              "key": "limit",
+              "value": "50"
+            },
+            {
+              "key": "offset",
+              "value": "0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Get Auctions (User - By Category)",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost/Aiuction/api/get_auctions.php?category=car&limit=50&offset=0",
+          "protocol": "http",
+          "host": ["localhost"],
+          "path": ["Aiuction", "api", "get_auctions.php"],
+          "query": [
+            {
+              "key": "category",
+              "value": "car"
+            },
+            {
+              "key": "limit",
+              "value": "50"
+            },
+            {
+              "key": "offset",
+              "value": "0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Admin Get Auctions",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"admin_user_id\": 3,\n  \"status\": \"Active\",\n  \"limit\": 100,\n  \"offset\": 0\n}"
+        },
+        "url": {
+          "raw": "http://localhost/Aiuction/api/admin_get_auctions.php",
+          "protocol": "http",
+          "host": ["localhost"],
+          "path": ["Aiuction", "api", "admin_get_auctions.php"]
+        }
+      }
+    },
+    {
+      "name": "Admin Create Auction (JSON Raw)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"user_id\": 3,\n  \"title\": \"Vintage Watch Collection\",\n  \"description\": \"Rare Swiss watches from 1950s\",\n  \"category\": \"watches\",\n  \"start_date\": \"2025-12-10 10:00:00\",\n  \"end_date\": \"2025-12-20 18:00:00\",\n  \"start_price\": \"5000.00\",\n  \"location\": \"Geneva, Switzerland\",\n  \"image_url\": \"/images/watches.jpg\",\n  \"status\": \"Active\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost/Aiuction/api/admin_create_auction.php",
+          "protocol": "http",
+          "host": ["localhost"],
+          "path": ["Aiuction", "api", "admin_create_auction.php"]
+        }
+      }
+    },
+    {
+      "name": "Admin Create Auction (Form-Data)",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "user_id",
+              "value": "3",
+              "type": "text"
+            },
+            {
+              "key": "title",
+              "value": "Luxury Diamond Ring",
+              "type": "text"
+            },
+            {
+              "key": "description",
+              "value": "Stunning 5-carat diamond engagement ring",
+              "type": "text"
+            },
+            {
+              "key": "category",
+              "value": "jewelry",
+              "type": "text"
+            },
+            {
+              "key": "start_date",
+              "value": "2025-12-08 14:00:00",
+              "type": "text"
+            },
+            {
+              "key": "end_date",
+              "value": "2025-12-18 20:00:00",
+              "type": "text"
+            },
+            {
+              "key": "start_price",
+              "value": "15000.00",
+              "type": "text"
+            },
+            {
+              "key": "location",
+              "value": "New York, NY",
+              "type": "text"
+            },
+            {
+              "key": "image_url",
+              "value": "/images/diamond_ring.jpg",
+              "type": "text"
+            },
+            {
+              "key": "status",
+              "value": "Active",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost/Aiuction/api/admin_create_auction.php",
+          "protocol": "http",
+          "host": ["localhost"],
+          "path": ["Aiuction", "api", "admin_create_auction.php"]
+        }
+      }
+    },
+    {
+      "name": "Admin Edit Auction",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"admin_user_id\": 3,\n  \"auction_id\": 1,\n  \"status\": \"Closed\",\n  \"current_price\": \"150000.00\",\n  \"end_date\": \"2025-12-15 18:00:00\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost/Aiuction/api/admin_edit_auction.php",
+          "protocol": "http",
+          "host": ["localhost"],
+          "path": ["Aiuction", "api", "admin_edit_auction.php"]
+        }
+      }
+    },
+    {
+      "name": "Admin Delete Auction",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"admin_user_id\": 3,\n  \"auction_id\": 1\n}"
+        },
+        "url": {
+          "raw": "http://localhost/Aiuction/api/admin_delete_auction.php",
+          "protocol": "http",
+          "host": ["localhost"],
+          "path": ["Aiuction", "api", "admin_delete_auction.php"]
+        }
+      }
+    }
+  ]
+}

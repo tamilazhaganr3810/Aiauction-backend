@@ -1,0 +1,501 @@
+name,year,price,location,date,time,mobile_no,small_description,image
+Laptop Model 825,2023,52994,Madurai,14-09-2025,04:34:12,9876000002,Good working condition electronic item.,electronics_001.jpg
+Laptop Model 825,2023,52994,Madurai,14-09-2025,04:34:12,9876000002,Good working condition electronic item.,electronics_002.jpg
+Mobile Model 880,2016,57214,Chennai,10-08-2025,04:34:12,9876000003,Good working condition electronic item.,electronics_003.jpg
+Monitor Model 926,2019,135303,Coimbatore,04-05-2025,04:34:12,9876000004,Good working condition electronic item.,electronics_004.jpg
+Smart TV Model 729,2023,121578,Trichy,07-05-2024,04:34:12,9876000005,Good working condition electronic item.,electronics_005.jpg
+Smartphone Model 213,2019,133724,Madurai,16-08-2024,04:34:12,9876000006,Good working condition electronic item.,electronics_006.jpg
+VR Headset Model 383,2019,108872,Chennai,16-10-2025,04:34:12,9876000007,Good working condition electronic item.,electronics_007.jpg
+Monitor Model 341,2023,112897,Madurai,17-09-2025,04:34:12,9876000008,Good working condition electronic item.,electronics_008.jpg
+Monitor Model 721,2023,103185,Delhi,06-09-2025,04:34:12,9876000009,Good working condition electronic item.,electronics_009.jpg
+Drone Model 689,2016,122717,Madurai,17-10-2024,04:34:12,9876000010,Good working condition electronic item.,electronics_010.jpg
+Mobile Model 515,2016,124171,Delhi,24-12-2023,04:34:12,9876000011,Good working condition electronic item.,electronics_011.jpg
+Gaming Console Model 151,2021,128439,Hyderabad,17-10-2024,04:34:12,9876000012,Good working condition electronic item.,electronics_012.jpg
+Mobile Model 344,2023,97038,Bangalore,05-07-2024,04:34:12,9876000013,Good working condition electronic item.,electronics_013.jpg
+Smart TV Model 616,2019,92547,Madurai,31-12-2024,04:34:12,9876000014,Good working condition electronic item.,electronics_014.jpg
+Monitor Model 335,2023,156058,Delhi,05-08-2024,04:34:12,9876000015,Good working condition electronic item.,electronics_015.jpg
+Monitor Model 944,2024,115990,Chennai,31-07-2025,04:34:12,9876000016,Good working condition electronic item.,electronics_016.jpg
+Mobile Model 615,2020,15328,Mumbai,25-11-2024,04:34:12,9876000017,Good working condition electronic item.,electronics_017.jpg
+Smartphone Model 574,2016,54844,Mumbai,24-12-2024,04:34:12,9876000018,Good working condition electronic item.,electronics_018.jpg
+Mobile Model 423,2022,114564,Madurai,19-11-2024,04:34:12,9876000019,Good working condition electronic item.,electronics_019.jpg
+Laptop Model 252,2020,60941,Mumbai,20-11-2025,04:34:12,9876000020,Good working condition electronic item.,electronics_020.jpg
+Smartwatch Model 843,2024,17697,Hyderabad,28-12-2024,04:34:12,9876000021,Good working condition electronic item.,electronics_021.jpg
+Smartphone Model 146,2024,174922,Coimbatore,23-05-2024,04:34:12,9876000022,Good working condition electronic item.,electronics_022.jpg
+Mobile Model 212,2017,46965,Madurai,29-01-2024,04:34:12,9876000023,Good working condition electronic item.,electronics_023.jpg
+Gaming Console Model 372,2018,4416,Chennai,21-06-2025,04:34:12,9876000024,Good working condition electronic item.,electronics_024.jpg
+Bluetooth Speaker Model 913,2020,8135,Hyderabad,17-11-2025,04:34:12,9876000025,Good working condition electronic item.,electronics_025.jpg
+Laptop Model 755,2022,63354,Mumbai,18-08-2024,04:34:12,9876000026,Good working condition electronic item.,electronics_026.jpg
+Monitor Model 493,2017,130421,Hyderabad,09-09-2025,04:34:12,9876000027,Good working condition electronic item.,electronics_027.jpg
+Laptop Model 740,2021,25830,Coimbatore,28-10-2025,04:34:12,9876000028,Good working condition electronic item.,electronics_028.jpg
+Graphics Card Model 457,2016,97611,Delhi,22-10-2024,04:34:12,9876000029,Good working condition electronic item.,electronics_029.jpg
+Smart TV Model 366,2024,173192,Mumbai,10-05-2024,04:34:12,9876000030,Good working condition electronic item.,electronics_030.jpg
+Laptop Model 222,2021,169816,Coimbatore,07-02-2025,04:34:12,9876000031,Good working condition electronic item.,electronics_031.jpg
+Laptop Model 582,2021,149766,Delhi,07-08-2024,04:34:12,9876000032,Good working condition electronic item.,electronics_032.jpg
+Monitor Model 257,2016,92595,Coimbatore,23-12-2023,04:34:12,9876000033,Good working condition electronic item.,electronics_033.jpg
+Motherboard Model 263,2024,161643,Delhi,18-03-2025,04:34:12,9876000034,Good working condition electronic item.,electronics_034.jpg
+Smartwatch Model 933,2019,139941,Coimbatore,30-08-2024,04:34:12,9876000035,Good working condition electronic item.,electronics_035.jpg
+Laptop Model 297,2018,19624,Hyderabad,08-03-2025,04:34:12,9876000036,Good working condition electronic item.,electronics_036.jpg
+VR Headset Model 219,2017,172193,Madurai,10-07-2024,04:34:12,9876000037,Good working condition electronic item.,electronics_037.jpg
+RAM Stick Model 885,2022,167990,Madurai,11-12-2024,04:34:12,9876000038,Good working condition electronic item.,electronics_038.jpg
+Home Theater Model 148,2020,162002,Hyderabad,26-10-2025,04:34:12,9876000039,Good working condition electronic item.,electronics_039.jpg
+Motherboard Model 277,2018,45698,Mumbai,07-07-2024,04:34:12,9876000040,Good working condition electronic item.,electronics_040.jpg
+Smart TV Model 881,2019,114943,Mumbai,11-02-2024,04:34:12,9876000041,Good working condition electronic item.,electronics_041.jpg
+Drone Model 937,2024,142750,Delhi,07-06-2024,04:34:12,9876000042,Good working condition electronic item.,electronics_042.jpg
+Monitor Model 899,2022,172750,Bangalore,23-10-2024,04:34:12,9876000043,Good working condition electronic item.,electronics_043.jpg
+Wireless Earbuds Model 869,2017,145084,Madurai,06-06-2025,04:34:12,9876000044,Good working condition electronic item.,electronics_044.jpg
+Mobile Model 795,2023,92369,Trichy,05-10-2024,04:34:12,9876000045,Good working condition electronic item.,electronics_045.jpg
+Mobile Model 911,2021,118884,Madurai,20-07-2025,04:34:12,9876000046,Good working condition electronic item.,electronics_046.jpg
+Home Theater Model 298,2022,117084,Coimbatore,10-12-2025,04:34:12,9876000047,Good working condition electronic item.,electronics_047.jpg
+Smartwatch Model 755,2019,69762,Mumbai,05-07-2024,04:34:12,9876000048,Good working condition electronic item.,electronics_048.jpg
+Smartphone Model 582,2024,141350,Chennai,06-05-2024,04:34:12,9876000049,Good working condition electronic item.,electronics_049.jpg
+VR Headset Model 464,2016,170262,Trichy,03-04-2025,04:34:12,9876000050,Good working condition electronic item.,electronics_050.jpg
+VR Headset Model 301,2024,53882,Hyderabad,05-08-2025,04:34:12,9876000051,Good working condition electronic item.,electronics_051.jpg
+Laptop Model 361,2016,77296,Delhi,30-06-2024,04:34:12,9876000052,Good working condition electronic item.,electronics_052.jpg
+Smartphone Model 854,2018,130222,Hyderabad,06-09-2025,04:34:12,9876000053,Good working condition electronic item.,electronics_053.jpg
+Smart TV Model 435,2023,84420,Bangalore,19-05-2025,04:34:12,9876000054,Good working condition electronic item.,electronics_054.jpg
+RAM Stick Model 944,2016,129758,Coimbatore,26-05-2024,04:34:12,9876000055,Good working condition electronic item.,electronics_055.jpg
+Wireless Earbuds Model 141,2017,99860,Chennai,06-10-2025,04:34:12,9876000056,Good working condition electronic item.,electronics_056.jpg
+Home Theater Model 378,2019,36881,Coimbatore,29-06-2025,04:34:12,9876000057,Good working condition electronic item.,electronics_057.jpg
+Tablet Model 982,2018,5945,Delhi,27-05-2025,04:34:12,9876000058,Good working condition electronic item.,electronics_058.jpg
+Drone Model 273,2023,144323,Bangalore,01-05-2024,04:34:12,9876000059,Good working condition electronic item.,electronics_059.jpg
+Laptop Model 381,2016,122819,Bangalore,23-09-2024,04:34:12,9876000060,Good working condition electronic item.,electronics_060.jpg
+Smartwatch Model 819,2022,82396,Trichy,21-07-2024,04:34:12,9876000061,Good working condition electronic item.,electronics_061.jpg
+Graphics Card Model 656,2020,84428,Trichy,23-06-2025,04:34:12,9876000062,Good working condition electronic item.,electronics_062.jpg
+Mobile Model 955,2020,41680,Madurai,22-09-2025,04:34:12,9876000063,Good working condition electronic item.,electronics_063.jpg
+Smartphone Model 769,2016,66898,Trichy,01-09-2024,04:34:12,9876000064,Good working condition electronic item.,electronics_064.jpg
+DSLR Camera Model 716,2018,39949,Delhi,22-02-2025,04:34:12,9876000065,Good working condition electronic item.,electronics_065.jpg
+Processor Model 407,2020,53371,Delhi,26-01-2024,04:34:12,9876000066,Good working condition electronic item.,electronics_066.jpg
+Smart TV Model 948,2016,67907,Trichy,25-04-2024,04:34:12,9876000067,Good working condition electronic item.,electronics_067.jpg
+Laptop Model 437,2024,129794,Delhi,04-09-2025,04:34:12,9876000068,Good working condition electronic item.,electronics_068.jpg
+Mobile Model 368,2021,163740,Madurai,21-11-2024,04:34:12,9876000069,Good working condition electronic item.,electronics_069.jpg
+Wireless Earbuds Model 229,2024,22744,Bangalore,03-04-2024,04:34:12,9876000070,Good working condition electronic item.,electronics_070.jpg
+Projector Model 334,2024,161461,Madurai,03-12-2025,04:34:12,9876000071,Good working condition electronic item.,electronics_071.jpg
+Laptop Model 467,2023,10884,Mumbai,02-09-2025,04:34:12,9876000072,Good working condition electronic item.,electronics_072.jpg
+External Hard Drive Model 174,2022,40512,Delhi,07-02-2025,04:34:12,9876000073,Good working condition electronic item.,electronics_073.jpg
+Graphics Card Model 341,2019,115156,Bangalore,08-08-2024,04:34:12,9876000074,Good working condition electronic item.,electronics_074.jpg
+Laptop Model 605,2020,139446,Coimbatore,02-05-2025,04:34:12,9876000075,Good working condition electronic item.,electronics_075.jpg
+Smart TV Model 105,2020,178527,Bangalore,06-04-2024,04:34:12,9876000076,Good working condition electronic item.,electronics_076.jpg
+Bluetooth Speaker Model 598,2021,171019,Madurai,16-09-2024,04:34:12,9876000077,Good working condition electronic item.,electronics_077.jpg
+RAM Stick Model 200,2020,176916,Coimbatore,02-08-2024,04:34:12,9876000078,Good working condition electronic item.,electronics_078.jpg
+Processor Model 719,2020,43988,Trichy,07-11-2024,04:34:12,9876000079,Good working condition electronic item.,electronics_079.jpg
+Home Theater Model 995,2024,169857,Hyderabad,17-12-2023,04:34:12,9876000080,Good working condition electronic item.,electronics_080.jpg
+Laptop Model 818,2018,139605,Trichy,24-03-2024,04:34:12,9876000081,Good working condition electronic item.,electronics_081.jpg
+Laptop Model 768,2021,138938,Hyderabad,09-11-2024,04:34:12,9876000082,Good working condition electronic item.,electronics_082.jpg
+Processor Model 653,2021,154600,Madurai,23-11-2025,04:34:12,9876000083,Good working condition electronic item.,electronics_083.jpg
+Laptop Model 403,2018,149574,Madurai,08-09-2024,04:34:12,9876000084,Good working condition electronic item.,electronics_084.jpg
+Smart TV Model 492,2020,58861,Trichy,01-08-2025,04:34:12,9876000085,Good working condition electronic item.,electronics_085.jpg
+Gaming Console Model 537,2021,74449,Chennai,15-06-2024,04:34:12,9876000086,Good working condition electronic item.,electronics_086.jpg
+VR Headset Model 730,2023,94999,Mumbai,09-09-2024,04:34:12,9876000087,Good working condition electronic item.,electronics_087.jpg
+Laptop Model 803,2022,57476,Mumbai,15-02-2024,04:34:12,9876000088,Good working condition electronic item.,electronics_088.jpg
+Smartphone Model 450,2019,177905,Trichy,16-09-2025,04:34:12,9876000089,Good working condition electronic item.,electronics_089.jpg
+Tablet Model 260,2016,118036,Chennai,30-12-2024,04:34:12,9876000090,Good working condition electronic item.,electronics_090.jpg
+Projector Model 667,2018,136945,Mumbai,20-05-2025,04:34:12,9876000091,Good working condition electronic item.,electronics_091.jpg
+Smart TV Model 669,2020,168371,Mumbai,14-03-2024,04:34:12,9876000092,Good working condition electronic item.,electronics_092.jpg
+Motherboard Model 360,2022,42649,Bangalore,30-07-2024,04:34:12,9876000093,Good working condition electronic item.,electronics_093.jpg
+Mobile Model 935,2018,82497,Hyderabad,07-03-2024,04:34:12,9876000094,Good working condition electronic item.,electronics_094.jpg
+VR Headset Model 214,2024,173385,Bangalore,26-12-2024,04:34:12,9876000095,Good working condition electronic item.,electronics_095.jpg
+Tablet Model 596,2018,62317,Bangalore,10-06-2024,04:34:12,9876000096,Good working condition electronic item.,electronics_096.jpg
+Motherboard Model 798,2024,132598,Madurai,20-01-2025,04:34:12,9876000097,Good working condition electronic item.,electronics_097.jpg
+Processor Model 681,2016,169155,Chennai,07-09-2025,04:34:12,9876000098,Good working condition electronic item.,electronics_098.jpg
+Bluetooth Speaker Model 205,2018,36854,Hyderabad,07-04-2025,04:34:12,9876000099,Good working condition electronic item.,electronics_099.jpg
+Bluetooth Speaker Model 305,2024,118883,Hyderabad,18-11-2025,04:34:12,9876000100,Good working condition electronic item.,electronics_100.jpg
+Projector Model 981,2024,108382,Trichy,05-11-2025,04:34:12,9876000101,Good working condition electronic item.,electronics_101.jpg
+Processor Model 745,2022,83694,Hyderabad,29-02-2024,04:34:12,9876000102,Good working condition electronic item.,electronics_102.jpg
+Smartwatch Model 752,2022,41540,Coimbatore,09-01-2024,04:34:12,9876000103,Good working condition electronic item.,electronics_103.jpg
+Graphics Card Model 711,2021,142486,Trichy,18-09-2024,04:34:12,9876000104,Good working condition electronic item.,electronics_104.jpg
+External Hard Drive Model 269,2022,66157,Coimbatore,19-08-2024,04:34:12,9876000105,Good working condition electronic item.,electronics_105.jpg
+Gaming Console Model 941,2016,82171,Mumbai,21-05-2025,04:34:12,9876000106,Good working condition electronic item.,electronics_106.jpg
+Mobile Model 873,2022,58583,Trichy,04-04-2024,04:34:12,9876000107,Good working condition electronic item.,electronics_107.jpg
+Graphics Card Model 755,2024,162508,Trichy,18-05-2024,04:34:12,9876000108,Good working condition electronic item.,electronics_108.jpg
+Power Bank Model 554,2018,140700,Trichy,12-10-2024,04:34:12,9876000109,Good working condition electronic item.,electronics_109.jpg
+RAM Stick Model 751,2022,142289,Madurai,06-12-2024,04:34:12,9876000110,Good working condition electronic item.,electronics_110.jpg
+Graphics Card Model 154,2018,59543,Trichy,02-01-2025,04:34:12,9876000111,Good working condition electronic item.,electronics_111.jpg
+Wireless Earbuds Model 333,2020,138259,Hyderabad,08-12-2025,04:34:12,9876000112,Good working condition electronic item.,electronics_112.jpg
+Wireless Earbuds Model 640,2024,147517,Mumbai,24-11-2025,04:34:12,9876000113,Good working condition electronic item.,electronics_113.jpg
+External Hard Drive Model 542,2016,118369,Madurai,18-02-2025,04:34:12,9876000114,Good working condition electronic item.,electronics_114.jpg
+Home Theater Model 914,2019,105503,Mumbai,28-05-2025,04:34:12,9876000115,Good working condition electronic item.,electronics_115.jpg
+Monitor Model 876,2018,133652,Madurai,25-12-2023,04:34:12,9876000116,Good working condition electronic item.,electronics_116.jpg
+Tablet Model 197,2018,169544,Mumbai,28-09-2025,04:34:12,9876000117,Good working condition electronic item.,electronics_117.jpg
+Smartwatch Model 887,2024,179747,Bangalore,22-01-2024,04:34:12,9876000118,Good working condition electronic item.,electronics_118.jpg
+Power Bank Model 679,2021,70420,Bangalore,31-10-2025,04:34:12,9876000119,Good working condition electronic item.,electronics_119.jpg
+Motherboard Model 308,2023,126039,Mumbai,18-09-2025,04:34:12,9876000120,Good working condition electronic item.,electronics_120.jpg
+Processor Model 460,2022,25866,Chennai,20-01-2024,04:34:12,9876000121,Good working condition electronic item.,electronics_121.jpg
+Monitor Model 760,2023,78117,Madurai,25-06-2025,04:34:12,9876000122,Good working condition electronic item.,electronics_122.jpg
+Power Bank Model 267,2023,58458,Hyderabad,14-02-2025,04:34:12,9876000123,Good working condition electronic item.,electronics_123.jpg
+Laptop Model 136,2017,25662,Delhi,13-04-2025,04:34:12,9876000124,Good working condition electronic item.,electronics_124.jpg
+External Hard Drive Model 514,2017,57129,Coimbatore,05-10-2025,04:34:12,9876000125,Good working condition electronic item.,electronics_125.jpg
+Drone Model 275,2021,26437,Chennai,24-09-2025,04:34:12,9876000126,Good working condition electronic item.,electronics_126.jpg
+Laptop Model 636,2024,34734,Hyderabad,24-09-2024,04:34:12,9876000127,Good working condition electronic item.,electronics_127.jpg
+Graphics Card Model 990,2024,37889,Coimbatore,06-04-2024,04:34:12,9876000128,Good working condition electronic item.,electronics_128.jpg
+Power Bank Model 963,2019,75973,Bangalore,23-03-2025,04:34:12,9876000129,Good working condition electronic item.,electronics_129.jpg
+Mobile Model 276,2017,59864,Mumbai,25-06-2024,04:34:12,9876000130,Good working condition electronic item.,electronics_130.jpg
+DSLR Camera Model 534,2020,65963,Chennai,26-11-2024,04:34:12,9876000131,Good working condition electronic item.,electronics_131.jpg
+Laptop Model 429,2018,81348,Hyderabad,04-10-2024,04:34:12,9876000132,Good working condition electronic item.,electronics_132.jpg
+Mobile Model 617,2023,3302,Mumbai,21-12-2023,04:34:12,9876000133,Good working condition electronic item.,electronics_133.jpg
+Monitor Model 391,2016,111902,Coimbatore,16-03-2025,04:34:12,9876000134,Good working condition electronic item.,electronics_134.jpg
+Power Bank Model 315,2020,27420,Delhi,16-06-2025,04:34:12,9876000135,Good working condition electronic item.,electronics_135.jpg
+Processor Model 239,2024,63182,Trichy,07-12-2025,04:34:12,9876000136,Good working condition electronic item.,electronics_136.jpg
+Home Theater Model 922,2020,161728,Hyderabad,15-11-2024,04:34:12,9876000137,Good working condition electronic item.,electronics_137.jpg
+Mobile Model 430,2023,131679,Trichy,21-10-2025,04:34:12,9876000138,Good working condition electronic item.,electronics_138.jpg
+Laptop Model 139,2024,166207,Trichy,06-09-2025,04:34:12,9876000139,Good working condition electronic item.,electronics_139.jpg
+Mobile Model 461,2018,18709,Delhi,12-03-2024,04:34:12,9876000140,Good working condition electronic item.,electronics_140.jpg
+Smart TV Model 886,2017,151170,Trichy,18-09-2024,04:34:12,9876000141,Good working condition electronic item.,electronics_141.jpg
+Laptop Model 953,2024,178893,Bangalore,20-05-2025,04:34:12,9876000142,Good working condition electronic item.,electronics_142.jpg
+Drone Model 982,2023,167894,Madurai,28-07-2024,04:34:12,9876000143,Good working condition electronic item.,electronics_143.jpg
+Motherboard Model 387,2018,3846,Delhi,30-12-2023,04:34:12,9876000144,Good working condition electronic item.,electronics_144.jpg
+Monitor Model 493,2023,153933,Hyderabad,27-08-2024,04:34:12,9876000145,Good working condition electronic item.,electronics_145.jpg
+Motherboard Model 412,2023,161935,Bangalore,09-03-2025,04:34:12,9876000146,Good working condition electronic item.,electronics_146.jpg
+Mobile Model 862,2020,114062,Madurai,23-03-2024,04:34:12,9876000147,Good working condition electronic item.,electronics_147.jpg
+Power Bank Model 892,2023,40450,Hyderabad,22-12-2024,04:34:12,9876000148,Good working condition electronic item.,electronics_148.jpg
+Smartwatch Model 550,2018,19838,Madurai,21-08-2025,04:34:12,9876000149,Good working condition electronic item.,electronics_149.jpg
+Smart TV Model 766,2024,162267,Hyderabad,19-10-2025,04:34:12,9876000150,Good working condition electronic item.,electronics_150.jpg
+Home Theater Model 865,2019,73335,Trichy,24-04-2025,04:34:12,9876000151,Good working condition electronic item.,electronics_151.jpg
+Laptop Model 829,2020,59857,Coimbatore,08-03-2024,04:34:12,9876000152,Good working condition electronic item.,electronics_152.jpg
+Smart TV Model 995,2018,131298,Bangalore,29-04-2025,04:34:12,9876000153,Good working condition electronic item.,electronics_153.jpg
+Tablet Model 765,2024,136549,Delhi,12-08-2025,04:34:12,9876000154,Good working condition electronic item.,electronics_154.jpg
+Laptop Model 836,2024,167065,Coimbatore,20-06-2024,04:34:12,9876000155,Good working condition electronic item.,electronics_155.jpg
+Processor Model 742,2021,121281,Trichy,28-08-2024,04:34:12,9876000156,Good working condition electronic item.,electronics_156.jpg
+External Hard Drive Model 702,2017,31489,Madurai,15-12-2024,04:34:12,9876000157,Good working condition electronic item.,electronics_157.jpg
+Smart TV Model 999,2019,44343,Delhi,19-05-2025,04:34:12,9876000158,Good working condition electronic item.,electronics_158.jpg
+Laptop Model 107,2023,134031,Coimbatore,21-11-2024,04:34:12,9876000159,Good working condition electronic item.,electronics_159.jpg
+Smartwatch Model 721,2017,37834,Delhi,24-08-2025,04:34:12,9876000160,Good working condition electronic item.,electronics_160.jpg
+Monitor Model 425,2019,95082,Delhi,29-06-2024,04:34:12,9876000161,Good working condition electronic item.,electronics_161.jpg
+RAM Stick Model 352,2021,131725,Mumbai,05-03-2025,04:34:12,9876000162,Good working condition electronic item.,electronics_162.jpg
+Projector Model 663,2020,83984,Coimbatore,23-11-2024,04:34:12,9876000163,Good working condition electronic item.,electronics_163.jpg
+Graphics Card Model 238,2022,100766,Trichy,24-02-2024,04:34:12,9876000164,Good working condition electronic item.,electronics_164.jpg
+Bluetooth Speaker Model 859,2020,14445,Trichy,16-07-2025,04:34:12,9876000165,Good working condition electronic item.,electronics_165.jpg
+RAM Stick Model 377,2019,166834,Mumbai,17-06-2024,04:34:12,9876000166,Good working condition electronic item.,electronics_166.jpg
+Gaming Console Model 971,2019,71036,Chennai,11-03-2025,04:34:12,9876000167,Good working condition electronic item.,electronics_167.jpg
+Power Bank Model 821,2022,156455,Coimbatore,03-07-2025,04:34:12,9876000168,Good working condition electronic item.,electronics_168.jpg
+RAM Stick Model 852,2019,71330,Hyderabad,24-09-2025,04:34:12,9876000169,Good working condition electronic item.,electronics_169.jpg
+Processor Model 531,2016,155075,Chennai,29-01-2024,04:34:12,9876000170,Good working condition electronic item.,electronics_170.jpg
+Gaming Console Model 297,2018,98531,Trichy,10-07-2024,04:34:12,9876000171,Good working condition electronic item.,electronics_171.jpg
+VR Headset Model 668,2023,21310,Delhi,16-05-2024,04:34:12,9876000172,Good working condition electronic item.,electronics_172.jpg
+Smartwatch Model 817,2018,170769,Coimbatore,26-10-2024,04:34:12,9876000173,Good working condition electronic item.,electronics_173.jpg
+Bluetooth Speaker Model 833,2020,130891,Coimbatore,11-11-2025,04:34:12,9876000174,Good working condition electronic item.,electronics_174.jpg
+Laptop Model 956,2016,141976,Coimbatore,16-05-2024,04:34:12,9876000175,Good working condition electronic item.,electronics_175.jpg
+Tablet Model 650,2023,86887,Chennai,31-01-2025,04:34:12,9876000176,Good working condition electronic item.,electronics_176.jpg
+Mobile Model 800,2019,178694,Trichy,17-09-2024,04:34:12,9876000177,Good working condition electronic item.,electronics_177.jpg
+Laptop Model 968,2019,163803,Mumbai,03-02-2024,04:34:12,9876000178,Good working condition electronic item.,electronics_178.jpg
+Mobile Model 556,2022,65582,Madurai,19-04-2025,04:34:12,9876000179,Good working condition electronic item.,electronics_179.jpg
+VR Headset Model 127,2016,98023,Coimbatore,26-02-2025,04:34:12,9876000180,Good working condition electronic item.,electronics_180.jpg
+Motherboard Model 643,2016,174842,Coimbatore,19-02-2024,04:34:12,9876000181,Good working condition electronic item.,electronics_181.jpg
+Smartwatch Model 348,2024,47452,Bangalore,22-07-2024,04:34:12,9876000182,Good working condition electronic item.,electronics_182.jpg
+Smart TV Model 160,2017,55406,Hyderabad,26-10-2024,04:34:12,9876000183,Good working condition electronic item.,electronics_183.jpg
+Graphics Card Model 232,2016,37244,Madurai,19-01-2024,04:34:12,9876000184,Good working condition electronic item.,electronics_184.jpg
+Gaming Console Model 474,2022,13733,Bangalore,23-01-2025,04:34:12,9876000185,Good working condition electronic item.,electronics_185.jpg
+Mobile Model 187,2020,144925,Trichy,27-11-2025,04:34:12,9876000186,Good working condition electronic item.,electronics_186.jpg
+Graphics Card Model 574,2020,57623,Hyderabad,01-10-2025,04:34:12,9876000187,Good working condition electronic item.,electronics_187.jpg
+Laptop Model 221,2023,6114,Delhi,25-11-2025,04:34:12,9876000188,Good working condition electronic item.,electronics_188.jpg
+Mobile Model 818,2023,155401,Trichy,20-11-2024,04:34:12,9876000189,Good working condition electronic item.,electronics_189.jpg
+RAM Stick Model 193,2017,9872,Delhi,11-07-2024,04:34:12,9876000190,Good working condition electronic item.,electronics_190.jpg
+Drone Model 415,2022,134099,Trichy,05-03-2025,04:34:12,9876000191,Good working condition electronic item.,electronics_191.jpg
+Drone Model 205,2016,17268,Trichy,09-09-2024,04:34:12,9876000192,Good working condition electronic item.,electronics_192.jpg
+Laptop Model 560,2016,95023,Hyderabad,13-04-2025,04:34:12,9876000193,Good working condition electronic item.,electronics_193.jpg
+Laptop Model 998,2016,87473,Mumbai,25-09-2025,04:34:12,9876000194,Good working condition electronic item.,electronics_194.jpg
+Monitor Model 286,2019,121220,Trichy,04-10-2024,04:34:12,9876000195,Good working condition electronic item.,electronics_195.jpg
+Tablet Model 387,2019,109080,Coimbatore,07-08-2024,04:34:12,9876000196,Good working condition electronic item.,electronics_196.jpg
+Bluetooth Speaker Model 172,2021,160521,Bangalore,02-02-2024,04:34:12,9876000197,Good working condition electronic item.,electronics_197.jpg
+External Hard Drive Model 993,2023,9030,Coimbatore,08-06-2024,04:34:12,9876000198,Good working condition electronic item.,electronics_198.jpg
+External Hard Drive Model 468,2021,126343,Bangalore,25-05-2025,04:34:12,9876000199,Good working condition electronic item.,electronics_199.jpg
+Wireless Earbuds Model 536,2022,14778,Trichy,08-01-2024,04:34:12,9876000200,Good working condition electronic item.,electronics_200.jpg
+Power Bank Model 866,2024,150173,Chennai,28-12-2023,04:34:12,9876000201,Good working condition electronic item.,electronics_201.jpg
+Smart TV Model 319,2021,117679,Madurai,15-12-2024,04:34:12,9876000202,Good working condition electronic item.,electronics_202.jpg
+Bluetooth Speaker Model 426,2017,39414,Chennai,12-10-2025,04:34:12,9876000203,Good working condition electronic item.,electronics_203.jpg
+DSLR Camera Model 459,2019,28610,Madurai,10-06-2025,04:34:12,9876000204,Good working condition electronic item.,electronics_204.jpg
+Laptop Model 707,2021,96172,Coimbatore,12-08-2025,04:34:12,9876000205,Good working condition electronic item.,electronics_205.jpg
+Projector Model 102,2019,108288,Hyderabad,28-03-2025,04:34:12,9876000206,Good working condition electronic item.,electronics_206.jpg
+DSLR Camera Model 693,2019,44586,Hyderabad,23-06-2024,04:34:12,9876000207,Good working condition electronic item.,electronics_207.jpg
+Home Theater Model 518,2016,91538,Delhi,21-09-2024,04:34:12,9876000208,Good working condition electronic item.,electronics_208.jpg
+Mobile Model 291,2023,55356,Bangalore,19-08-2025,04:34:12,9876000209,Good working condition electronic item.,electronics_209.jpg
+Mobile Model 888,2024,126609,Coimbatore,21-04-2024,04:34:12,9876000210,Good working condition electronic item.,electronics_210.jpg
+Power Bank Model 285,2020,172652,Bangalore,30-06-2024,04:34:12,9876000211,Good working condition electronic item.,electronics_211.jpg
+Laptop Model 344,2022,116140,Trichy,25-08-2025,04:34:12,9876000212,Good working condition electronic item.,electronics_212.jpg
+Projector Model 472,2018,85665,Delhi,24-04-2024,04:34:12,9876000213,Good working condition electronic item.,electronics_213.jpg
+Wireless Earbuds Model 716,2024,108709,Bangalore,04-07-2024,04:34:12,9876000214,Good working condition electronic item.,electronics_214.jpg
+Laptop Model 778,2024,78965,Trichy,08-11-2024,04:34:12,9876000215,Good working condition electronic item.,electronics_215.jpg
+Laptop Model 894,2022,40401,Bangalore,20-10-2024,04:34:12,9876000216,Good working condition electronic item.,electronics_216.jpg
+Motherboard Model 678,2016,135387,Trichy,15-06-2025,04:34:12,9876000217,Good working condition electronic item.,electronics_217.jpg
+Laptop Model 479,2019,65437,Delhi,03-02-2025,04:34:12,9876000218,Good working condition electronic item.,electronics_218.jpg
+Gaming Console Model 813,2022,107123,Coimbatore,15-08-2025,04:34:12,9876000219,Good working condition electronic item.,electronics_219.jpg
+Laptop Model 349,2018,87609,Hyderabad,02-09-2025,04:34:12,9876000220,Good working condition electronic item.,electronics_220.jpg
+External Hard Drive Model 441,2023,20739,Delhi,06-04-2024,04:34:12,9876000221,Good working condition electronic item.,electronics_221.jpg
+Mobile Model 915,2017,70406,Madurai,25-05-2024,04:34:12,9876000222,Good working condition electronic item.,electronics_222.jpg
+Bluetooth Speaker Model 327,2017,111872,Hyderabad,27-12-2024,04:34:12,9876000223,Good working condition electronic item.,electronics_223.jpg
+Smart TV Model 710,2018,31917,Trichy,06-04-2025,04:34:12,9876000224,Good working condition electronic item.,electronics_224.jpg
+Power Bank Model 549,2024,58726,Mumbai,06-02-2024,04:34:12,9876000225,Good working condition electronic item.,electronics_225.jpg
+Tablet Model 664,2016,156816,Mumbai,11-07-2025,04:34:12,9876000226,Good working condition electronic item.,electronics_226.jpg
+Wireless Earbuds Model 309,2023,113456,Coimbatore,04-10-2024,04:34:12,9876000227,Good working condition electronic item.,electronics_227.jpg
+Laptop Model 132,2020,87167,Trichy,08-09-2024,04:34:12,9876000228,Good working condition electronic item.,electronics_228.jpg
+Laptop Model 747,2017,82301,Coimbatore,13-06-2025,04:34:12,9876000229,Good working condition electronic item.,electronics_229.jpg
+Projector Model 892,2016,17089,Trichy,27-06-2024,04:34:12,9876000230,Good working condition electronic item.,electronics_230.jpg
+External Hard Drive Model 745,2022,124470,Chennai,02-11-2025,04:34:12,9876000231,Good working condition electronic item.,electronics_231.jpg
+Graphics Card Model 621,2016,135413,Trichy,13-07-2025,04:34:12,9876000232,Good working condition electronic item.,electronics_232.jpg
+Home Theater Model 898,2020,168482,Mumbai,21-08-2024,04:34:12,9876000233,Good working condition electronic item.,electronics_233.jpg
+Mobile Model 612,2022,80554,Madurai,28-07-2024,04:34:12,9876000234,Good working condition electronic item.,electronics_234.jpg
+Bluetooth Speaker Model 519,2016,105226,Hyderabad,28-10-2024,04:34:12,9876000235,Good working condition electronic item.,electronics_235.jpg
+Smartwatch Model 183,2021,167260,Trichy,09-12-2024,04:34:12,9876000236,Good working condition electronic item.,electronics_236.jpg
+Motherboard Model 785,2016,114107,Coimbatore,11-04-2024,04:34:12,9876000237,Good working condition electronic item.,electronics_237.jpg
+External Hard Drive Model 968,2019,63748,Chennai,28-09-2025,04:34:12,9876000238,Good working condition electronic item.,electronics_238.jpg
+Tablet Model 806,2017,99233,Coimbatore,20-07-2024,04:34:12,9876000239,Good working condition electronic item.,electronics_239.jpg
+Tablet Model 420,2017,27212,Mumbai,26-06-2025,04:34:12,9876000240,Good working condition electronic item.,electronics_240.jpg
+DSLR Camera Model 448,2022,7576,Mumbai,16-07-2024,04:34:12,9876000241,Good working condition electronic item.,electronics_241.jpg
+Laptop Model 145,2020,103396,Chennai,26-02-2024,04:34:12,9876000242,Good working condition electronic item.,electronics_242.jpg
+Monitor Model 356,2021,10619,Coimbatore,22-05-2025,04:34:12,9876000243,Good working condition electronic item.,electronics_243.jpg
+Projector Model 297,2022,88585,Chennai,20-10-2025,04:34:12,9876000244,Good working condition electronic item.,electronics_244.jpg
+Monitor Model 465,2024,71318,Chennai,20-06-2025,04:34:12,9876000245,Good working condition electronic item.,electronics_245.jpg
+RAM Stick Model 799,2024,67021,Bangalore,22-02-2025,04:34:12,9876000246,Good working condition electronic item.,electronics_246.jpg
+Laptop Model 832,2019,166520,Delhi,28-07-2024,04:34:12,9876000247,Good working condition electronic item.,electronics_247.jpg
+VR Headset Model 211,2021,70630,Hyderabad,19-08-2025,04:34:12,9876000248,Good working condition electronic item.,electronics_248.jpg
+Projector Model 586,2024,36246,Mumbai,17-02-2025,04:34:12,9876000249,Good working condition electronic item.,electronics_249.jpg
+Processor Model 698,2020,44262,Chennai,06-04-2025,04:34:12,9876000250,Good working condition electronic item.,electronics_250.jpg
+Mobile Model 900,2017,86283,Bangalore,31-05-2025,04:34:12,9876000251,Good working condition electronic item.,electronics_251.jpg
+Processor Model 195,2022,81228,Delhi,29-09-2025,04:34:12,9876000252,Good working condition electronic item.,electronics_252.jpg
+Laptop Model 275,2023,68689,Trichy,05-03-2025,04:34:12,9876000253,Good working condition electronic item.,electronics_253.jpg
+Mobile Model 957,2021,84905,Chennai,05-07-2024,04:34:12,9876000254,Good working condition electronic item.,electronics_254.jpg
+Smartwatch Model 150,2021,47099,Hyderabad,16-05-2025,04:34:12,9876000255,Good working condition electronic item.,electronics_255.jpg
+Mobile Model 437,2016,177097,Chennai,09-11-2025,04:34:12,9876000256,Good working condition electronic item.,electronics_256.jpg
+Laptop Model 145,2016,129884,Madurai,12-12-2024,04:34:12,9876000257,Good working condition electronic item.,electronics_257.jpg
+Tablet Model 166,2020,31375,Mumbai,13-11-2025,04:34:12,9876000258,Good working condition electronic item.,electronics_258.jpg
+Power Bank Model 354,2020,164663,Coimbatore,03-09-2025,04:34:12,9876000259,Good working condition electronic item.,electronics_259.jpg
+Power Bank Model 551,2017,92310,Coimbatore,06-09-2025,04:34:12,9876000260,Good working condition electronic item.,electronics_260.jpg
+Smartphone Model 107,2022,97143,Delhi,07-09-2024,04:34:12,9876000261,Good working condition electronic item.,electronics_261.jpg
+Processor Model 567,2019,166523,Trichy,03-06-2025,04:34:12,9876000262,Good working condition electronic item.,electronics_262.jpg
+Bluetooth Speaker Model 395,2023,23465,Trichy,23-09-2025,04:34:12,9876000263,Good working condition electronic item.,electronics_263.jpg
+Monitor Model 845,2016,11052,Madurai,17-12-2024,04:34:12,9876000264,Good working condition electronic item.,electronics_264.jpg
+External Hard Drive Model 191,2019,127163,Madurai,10-05-2024,04:34:12,9876000265,Good working condition electronic item.,electronics_265.jpg
+Mobile Model 712,2019,64718,Madurai,25-07-2025,04:34:12,9876000266,Good working condition electronic item.,electronics_266.jpg
+Gaming Console Model 692,2019,125577,Coimbatore,10-04-2024,04:34:12,9876000267,Good working condition electronic item.,electronics_267.jpg
+Bluetooth Speaker Model 629,2020,73138,Hyderabad,21-06-2024,04:34:12,9876000268,Good working condition electronic item.,electronics_268.jpg
+Smartphone Model 855,2019,81223,Mumbai,04-10-2025,04:34:12,9876000269,Good working condition electronic item.,electronics_269.jpg
+Laptop Model 819,2016,35529,Madurai,17-01-2025,04:34:12,9876000270,Good working condition electronic item.,electronics_270.jpg
+RAM Stick Model 216,2017,47268,Bangalore,26-12-2023,04:34:12,9876000271,Good working condition electronic item.,electronics_271.jpg
+Processor Model 736,2022,71228,Bangalore,12-08-2024,04:34:12,9876000272,Good working condition electronic item.,electronics_272.jpg
+Wireless Earbuds Model 698,2024,80348,Madurai,11-03-2024,04:34:12,9876000273,Good working condition electronic item.,electronics_273.jpg
+Gaming Console Model 868,2020,177096,Trichy,25-01-2024,04:34:12,9876000274,Good working condition electronic item.,electronics_274.jpg
+Laptop Model 500,2023,32117,Bangalore,25-09-2025,04:34:12,9876000275,Good working condition electronic item.,electronics_275.jpg
+Home Theater Model 218,2016,64096,Hyderabad,27-05-2025,04:34:12,9876000276,Good working condition electronic item.,electronics_276.jpg
+Laptop Model 596,2020,108266,Chennai,03-08-2025,04:34:12,9876000277,Good working condition electronic item.,electronics_277.jpg
+Motherboard Model 587,2023,88930,Chennai,25-06-2024,04:34:12,9876000278,Good working condition electronic item.,electronics_278.jpg
+Power Bank Model 406,2021,163306,Hyderabad,01-10-2024,04:34:12,9876000279,Good working condition electronic item.,electronics_279.jpg
+Gaming Console Model 932,2018,93396,Hyderabad,20-03-2024,04:34:12,9876000280,Good working condition electronic item.,electronics_280.jpg
+Laptop Model 424,2018,140261,Madurai,27-03-2024,04:34:12,9876000281,Good working condition electronic item.,electronics_281.jpg
+Projector Model 323,2024,21616,Bangalore,14-02-2025,04:34:12,9876000282,Good working condition electronic item.,electronics_282.jpg
+Projector Model 835,2022,63304,Trichy,03-06-2025,04:34:12,9876000283,Good working condition electronic item.,electronics_283.jpg
+Bluetooth Speaker Model 251,2021,162525,Trichy,08-08-2024,04:34:12,9876000284,Good working condition electronic item.,electronics_284.jpg
+Mobile Model 101,2018,165986,Hyderabad,04-04-2024,04:34:12,9876000285,Good working condition electronic item.,electronics_285.jpg
+Smartphone Model 798,2019,72562,Madurai,22-11-2024,04:34:12,9876000286,Good working condition electronic item.,electronics_286.jpg
+Drone Model 308,2018,75920,Coimbatore,11-07-2025,04:34:12,9876000287,Good working condition electronic item.,electronics_287.jpg
+Smartphone Model 419,2017,149136,Hyderabad,02-07-2024,04:34:12,9876000288,Good working condition electronic item.,electronics_288.jpg
+Laptop Model 123,2016,73141,Madurai,16-01-2025,04:34:12,9876000289,Good working condition electronic item.,electronics_289.jpg
+Mobile Model 221,2019,89924,Delhi,31-05-2024,04:34:12,9876000290,Good working condition electronic item.,electronics_290.jpg
+Gaming Console Model 237,2018,8727,Hyderabad,16-03-2024,04:34:12,9876000291,Good working condition electronic item.,electronics_291.jpg
+Processor Model 870,2018,56746,Coimbatore,12-07-2024,04:34:12,9876000292,Good working condition electronic item.,electronics_292.jpg
+Home Theater Model 339,2023,90772,Delhi,08-09-2025,04:34:12,9876000293,Good working condition electronic item.,electronics_293.jpg
+Mobile Model 315,2020,92982,Madurai,06-02-2025,04:34:12,9876000294,Good working condition electronic item.,electronics_294.jpg
+Bluetooth Speaker Model 812,2018,60096,Mumbai,19-07-2024,04:34:12,9876000295,Good working condition electronic item.,electronics_295.jpg
+Tablet Model 757,2016,121018,Delhi,14-02-2025,04:34:12,9876000296,Good working condition electronic item.,electronics_296.jpg
+External Hard Drive Model 399,2020,76257,Madurai,07-08-2025,04:34:12,9876000297,Good working condition electronic item.,electronics_297.jpg
+VR Headset Model 560,2024,174659,Mumbai,24-01-2024,04:34:12,9876000298,Good working condition electronic item.,electronics_298.jpg
+Smart TV Model 184,2017,87598,Coimbatore,06-12-2025,04:34:12,9876000299,Good working condition electronic item.,electronics_299.jpg
+Projector Model 589,2017,75725,Mumbai,16-03-2024,04:34:12,9876000300,Good working condition electronic item.,electronics_300.jpg
+Wireless Earbuds Model 495,2016,46572,Delhi,14-02-2025,04:34:12,9876000301,Good working condition electronic item.,electronics_301.jpg
+Graphics Card Model 256,2024,64797,Chennai,29-09-2024,04:34:12,9876000302,Good working condition electronic item.,electronics_302.jpg
+Laptop Model 753,2021,15951,Trichy,29-06-2025,04:34:12,9876000303,Good working condition electronic item.,electronics_303.jpg
+Projector Model 660,2020,96534,Madurai,22-01-2025,04:34:12,9876000304,Good working condition electronic item.,electronics_304.jpg
+Smartwatch Model 646,2023,166437,Bangalore,16-06-2025,04:34:12,9876000305,Good working condition electronic item.,electronics_305.jpg
+Bluetooth Speaker Model 436,2020,17734,Chennai,11-04-2025,04:34:12,9876000306,Good working condition electronic item.,electronics_306.jpg
+Drone Model 312,2024,161331,Hyderabad,02-04-2024,04:34:12,9876000307,Good working condition electronic item.,electronics_307.jpg
+DSLR Camera Model 469,2019,5896,Madurai,25-01-2025,04:34:12,9876000308,Good working condition electronic item.,electronics_308.jpg
+Gaming Console Model 582,2023,100198,Madurai,14-10-2024,04:34:12,9876000309,Good working condition electronic item.,electronics_309.jpg
+Projector Model 732,2016,80890,Hyderabad,24-04-2024,04:34:12,9876000310,Good working condition electronic item.,electronics_310.jpg
+RAM Stick Model 532,2024,79218,Mumbai,15-03-2025,04:34:12,9876000311,Good working condition electronic item.,electronics_311.jpg
+Drone Model 399,2020,44731,Hyderabad,15-02-2025,04:34:12,9876000312,Good working condition electronic item.,electronics_312.jpg
+Graphics Card Model 951,2018,29648,Mumbai,05-10-2024,04:34:12,9876000313,Good working condition electronic item.,electronics_313.jpg
+Motherboard Model 325,2018,109940,Madurai,20-12-2024,04:34:12,9876000314,Good working condition electronic item.,electronics_314.jpg
+Home Theater Model 344,2021,9635,Hyderabad,12-12-2024,04:34:12,9876000315,Good working condition electronic item.,electronics_315.jpg
+Mobile Model 268,2024,69439,Madurai,05-03-2024,04:34:12,9876000316,Good working condition electronic item.,electronics_316.jpg
+RAM Stick Model 200,2024,56478,Bangalore,25-03-2025,04:34:12,9876000317,Good working condition electronic item.,electronics_317.jpg
+Laptop Model 252,2020,10358,Hyderabad,21-07-2025,04:34:12,9876000318,Good working condition electronic item.,electronics_318.jpg
+Graphics Card Model 296,2023,59028,Chennai,17-10-2024,04:34:12,9876000319,Good working condition electronic item.,electronics_319.jpg
+Processor Model 216,2018,19262,Madurai,15-06-2024,04:34:12,9876000320,Good working condition electronic item.,electronics_320.jpg
+Laptop Model 287,2018,83826,Madurai,15-07-2025,04:34:12,9876000321,Good working condition electronic item.,electronics_321.jpg
+Power Bank Model 902,2024,17657,Chennai,11-01-2024,04:34:12,9876000322,Good working condition electronic item.,electronics_322.jpg
+Drone Model 161,2024,84948,Mumbai,11-05-2025,04:34:12,9876000323,Good working condition electronic item.,electronics_323.jpg
+Motherboard Model 513,2018,3285,Madurai,08-06-2025,04:34:12,9876000324,Good working condition electronic item.,electronics_324.jpg
+Laptop Model 242,2019,91111,Mumbai,24-04-2025,04:34:12,9876000325,Good working condition electronic item.,electronics_325.jpg
+Smart TV Model 575,2023,143077,Bangalore,18-04-2025,04:34:12,9876000326,Good working condition electronic item.,electronics_326.jpg
+Smart TV Model 206,2016,128871,Madurai,02-09-2024,04:34:12,9876000327,Good working condition electronic item.,electronics_327.jpg
+Wireless Earbuds Model 100,2017,9714,Hyderabad,22-07-2024,04:34:12,9876000328,Good working condition electronic item.,electronics_328.jpg
+Smart TV Model 493,2022,134943,Chennai,22-11-2025,04:34:12,9876000329,Good working condition electronic item.,electronics_329.jpg
+Smart TV Model 271,2020,150511,Hyderabad,06-06-2024,04:34:12,9876000330,Good working condition electronic item.,electronics_330.jpg
+Laptop Model 394,2023,80337,Coimbatore,24-06-2024,04:34:12,9876000331,Good working condition electronic item.,electronics_331.jpg
+Laptop Model 488,2019,18295,Hyderabad,12-01-2025,04:34:12,9876000332,Good working condition electronic item.,electronics_332.jpg
+Smart TV Model 208,2018,86687,Chennai,21-01-2024,04:34:12,9876000333,Good working condition electronic item.,electronics_333.jpg
+Mobile Model 230,2017,28370,Bangalore,27-10-2025,04:34:12,9876000334,Good working condition electronic item.,electronics_334.jpg
+Laptop Model 999,2023,75696,Bangalore,14-01-2025,04:34:12,9876000335,Good working condition electronic item.,electronics_335.jpg
+Laptop Model 502,2024,22980,Coimbatore,02-10-2025,04:34:12,9876000336,Good working condition electronic item.,electronics_336.jpg
+Bluetooth Speaker Model 276,2018,159887,Bangalore,06-06-2024,04:34:12,9876000337,Good working condition electronic item.,electronics_337.jpg
+External Hard Drive Model 412,2020,55905,Bangalore,17-06-2024,04:34:12,9876000338,Good working condition electronic item.,electronics_338.jpg
+Graphics Card Model 313,2021,135837,Trichy,05-09-2024,04:34:12,9876000339,Good working condition electronic item.,electronics_339.jpg
+Laptop Model 176,2019,58251,Delhi,11-08-2025,04:34:12,9876000340,Good working condition electronic item.,electronics_340.jpg
+VR Headset Model 290,2016,100134,Bangalore,02-03-2025,04:34:12,9876000341,Good working condition electronic item.,electronics_341.jpg
+Projector Model 282,2021,38692,Hyderabad,07-02-2025,04:34:12,9876000342,Good working condition electronic item.,electronics_342.jpg
+Monitor Model 589,2020,159331,Mumbai,11-10-2024,04:34:12,9876000343,Good working condition electronic item.,electronics_343.jpg
+Motherboard Model 643,2016,139219,Delhi,30-04-2025,04:34:12,9876000344,Good working condition electronic item.,electronics_344.jpg
+Motherboard Model 459,2018,32736,Bangalore,22-11-2025,04:34:12,9876000345,Good working condition electronic item.,electronics_345.jpg
+Power Bank Model 407,2021,172008,Chennai,03-12-2025,04:34:12,9876000346,Good working condition electronic item.,electronics_346.jpg
+Gaming Console Model 210,2017,57106,Delhi,02-05-2024,04:34:12,9876000347,Good working condition electronic item.,electronics_347.jpg
+Power Bank Model 344,2023,138286,Mumbai,25-11-2024,04:34:12,9876000348,Good working condition electronic item.,electronics_348.jpg
+Graphics Card Model 754,2023,108508,Trichy,15-06-2025,04:34:12,9876000349,Good working condition electronic item.,electronics_349.jpg
+Drone Model 668,2024,57102,Chennai,16-08-2025,04:34:12,9876000350,Good working condition electronic item.,electronics_350.jpg
+Graphics Card Model 267,2020,163023,Coimbatore,29-08-2024,04:34:12,9876000351,Good working condition electronic item.,electronics_351.jpg
+Processor Model 527,2022,22814,Hyderabad,03-07-2024,04:34:12,9876000352,Good working condition electronic item.,electronics_352.jpg
+Mobile Model 261,2020,22425,Delhi,02-03-2024,04:34:12,9876000353,Good working condition electronic item.,electronics_353.jpg
+Laptop Model 676,2022,20083,Bangalore,21-10-2025,04:34:12,9876000354,Good working condition electronic item.,electronics_354.jpg
+Laptop Model 286,2022,152013,Mumbai,25-04-2024,04:34:12,9876000355,Good working condition electronic item.,electronics_355.jpg
+Laptop Model 922,2018,131279,Coimbatore,11-10-2025,04:34:12,9876000356,Good working condition electronic item.,electronics_356.jpg
+Laptop Model 382,2018,58745,Madurai,08-07-2024,04:34:12,9876000357,Good working condition electronic item.,electronics_357.jpg
+Laptop Model 663,2017,39047,Madurai,04-01-2024,04:34:12,9876000358,Good working condition electronic item.,electronics_358.jpg
+Laptop Model 314,2016,11699,Coimbatore,11-06-2025,04:34:12,9876000359,Good working condition electronic item.,electronics_359.jpg
+Processor Model 801,2021,165720,Trichy,21-12-2023,04:34:12,9876000360,Good working condition electronic item.,electronics_360.jpg
+Projector Model 335,2024,105670,Madurai,08-10-2024,04:34:12,9876000361,Good working condition electronic item.,electronics_361.jpg
+Gaming Console Model 116,2017,76042,Bangalore,12-01-2024,04:34:12,9876000362,Good working condition electronic item.,electronics_362.jpg
+Power Bank Model 347,2017,142970,Delhi,10-01-2025,04:34:12,9876000363,Good working condition electronic item.,electronics_363.jpg
+Tablet Model 442,2019,154347,Madurai,25-07-2025,04:34:12,9876000364,Good working condition electronic item.,electronics_364.jpg
+Smartphone Model 398,2020,12728,Delhi,26-04-2024,04:34:12,9876000365,Good working condition electronic item.,electronics_365.jpg
+Laptop Model 956,2021,60538,Delhi,09-05-2024,04:34:12,9876000366,Good working condition electronic item.,electronics_366.jpg
+Laptop Model 732,2018,140940,Coimbatore,13-02-2025,04:34:12,9876000367,Good working condition electronic item.,electronics_367.jpg
+RAM Stick Model 891,2024,31419,Bangalore,15-05-2024,04:34:12,9876000368,Good working condition electronic item.,electronics_368.jpg
+Laptop Model 852,2022,155352,Coimbatore,20-01-2025,04:34:12,9876000369,Good working condition electronic item.,electronics_369.jpg
+Graphics Card Model 489,2017,104893,Hyderabad,16-08-2025,04:34:12,9876000370,Good working condition electronic item.,electronics_370.jpg
+Wireless Earbuds Model 686,2020,51715,Delhi,26-03-2024,04:34:12,9876000371,Good working condition electronic item.,electronics_371.jpg
+Mobile Model 761,2017,172144,Mumbai,14-06-2024,04:34:12,9876000372,Good working condition electronic item.,electronics_372.jpg
+RAM Stick Model 118,2022,42204,Mumbai,23-09-2025,04:34:12,9876000373,Good working condition electronic item.,electronics_373.jpg
+Smartphone Model 435,2019,7418,Madurai,28-04-2024,04:34:12,9876000374,Good working condition electronic item.,electronics_374.jpg
+Smartphone Model 736,2020,71352,Chennai,28-07-2024,04:34:12,9876000375,Good working condition electronic item.,electronics_375.jpg
+Mobile Model 416,2017,153006,Coimbatore,12-10-2025,04:34:12,9876000376,Good working condition electronic item.,electronics_376.jpg
+External Hard Drive Model 723,2022,109800,Chennai,30-05-2024,04:34:12,9876000377,Good working condition electronic item.,electronics_377.jpg
+Smartphone Model 935,2017,97193,Bangalore,28-12-2023,04:34:12,9876000378,Good working condition electronic item.,electronics_378.jpg
+Laptop Model 819,2020,71239,Hyderabad,06-05-2025,04:34:12,9876000379,Good working condition electronic item.,electronics_379.jpg
+Mobile Model 833,2024,67193,Chennai,09-10-2024,04:34:12,9876000380,Good working condition electronic item.,electronics_380.jpg
+Tablet Model 802,2023,57345,Trichy,05-06-2025,04:34:12,9876000381,Good working condition electronic item.,electronics_381.jpg
+Bluetooth Speaker Model 648,2023,8107,Delhi,22-10-2024,04:34:12,9876000382,Good working condition electronic item.,electronics_382.jpg
+Smartwatch Model 644,2021,174821,Hyderabad,23-07-2025,04:34:12,9876000383,Good working condition electronic item.,electronics_383.jpg
+Laptop Model 153,2022,7364,Trichy,19-12-2024,04:34:12,9876000384,Good working condition electronic item.,electronics_384.jpg
+Graphics Card Model 441,2018,36266,Trichy,03-03-2024,04:34:12,9876000385,Good working condition electronic item.,electronics_385.jpg
+Processor Model 552,2023,108359,Hyderabad,06-06-2025,04:34:12,9876000386,Good working condition electronic item.,electronics_386.jpg
+Laptop Model 338,2020,176095,Trichy,08-10-2025,04:34:12,9876000387,Good working condition electronic item.,electronics_387.jpg
+Monitor Model 308,2023,9023,Mumbai,29-12-2024,04:34:12,9876000388,Good working condition electronic item.,electronics_388.jpg
+Smartphone Model 154,2020,122662,Coimbatore,10-04-2025,04:34:12,9876000389,Good working condition electronic item.,electronics_389.jpg
+Drone Model 618,2020,169913,Bangalore,18-02-2025,04:34:12,9876000390,Good working condition electronic item.,electronics_390.jpg
+DSLR Camera Model 935,2017,62779,Chennai,19-03-2025,04:34:12,9876000391,Good working condition electronic item.,electronics_391.jpg
+Laptop Model 198,2021,70892,Delhi,30-03-2025,04:34:12,9876000392,Good working condition electronic item.,electronics_392.jpg
+Laptop Model 687,2017,145904,Mumbai,04-06-2024,04:34:12,9876000393,Good working condition electronic item.,electronics_393.jpg
+Laptop Model 422,2021,67279,Chennai,23-01-2025,04:34:12,9876000394,Good working condition electronic item.,electronics_394.jpg
+Graphics Card Model 850,2023,58345,Delhi,24-06-2025,04:34:12,9876000395,Good working condition electronic item.,electronics_395.jpg
+Smartphone Model 443,2024,127445,Chennai,19-02-2024,04:34:12,9876000396,Good working condition electronic item.,electronics_396.jpg
+External Hard Drive Model 291,2016,60205,Madurai,31-10-2025,04:34:12,9876000397,Good working condition electronic item.,electronics_397.jpg
+External Hard Drive Model 497,2022,155697,Coimbatore,23-07-2025,04:34:12,9876000398,Good working condition electronic item.,electronics_398.jpg
+Power Bank Model 963,2024,110344,Hyderabad,15-02-2024,04:34:12,9876000399,Good working condition electronic item.,electronics_399.jpg
+Power Bank Model 834,2020,32123,Trichy,18-09-2025,04:34:12,9876000400,Good working condition electronic item.,electronics_400.jpg
+Laptop Model 321,2021,28091,Chennai,21-04-2024,04:34:12,9876000401,Good working condition electronic item.,electronics_401.jpg
+Mobile Model 358,2020,102335,Chennai,06-04-2024,04:34:12,9876000402,Good working condition electronic item.,electronics_402.jpg
+RAM Stick Model 797,2018,115127,Madurai,12-01-2025,04:34:12,9876000403,Good working condition electronic item.,electronics_403.jpg
+Gaming Console Model 664,2016,35938,Bangalore,03-09-2025,04:34:12,9876000404,Good working condition electronic item.,electronics_404.jpg
+Processor Model 681,2022,147088,Coimbatore,05-11-2024,04:34:12,9876000405,Good working condition electronic item.,electronics_405.jpg
+Drone Model 655,2016,140903,Mumbai,14-03-2024,04:34:12,9876000406,Good working condition electronic item.,electronics_406.jpg
+Bluetooth Speaker Model 163,2023,100349,Delhi,03-06-2025,04:34:12,9876000407,Good working condition electronic item.,electronics_407.jpg
+Monitor Model 260,2020,100231,Chennai,19-03-2025,04:34:12,9876000408,Good working condition electronic item.,electronics_408.jpg
+Laptop Model 717,2016,131484,Trichy,29-06-2025,04:34:12,9876000409,Good working condition electronic item.,electronics_409.jpg
+Power Bank Model 438,2021,175510,Chennai,06-09-2024,04:34:12,9876000410,Good working condition electronic item.,electronics_410.jpg
+Tablet Model 868,2021,168395,Bangalore,03-04-2024,04:34:12,9876000411,Good working condition electronic item.,electronics_411.jpg
+Gaming Console Model 902,2019,28554,Chennai,19-02-2024,04:34:12,9876000412,Good working condition electronic item.,electronics_412.jpg
+VR Headset Model 226,2023,150083,Hyderabad,24-10-2025,04:34:12,9876000413,Good working condition electronic item.,electronics_413.jpg
+Smartwatch Model 999,2022,14995,Mumbai,12-10-2024,04:34:12,9876000414,Good working condition electronic item.,electronics_414.jpg
+Mobile Model 332,2020,6323,Madurai,06-06-2025,04:34:12,9876000415,Good working condition electronic item.,electronics_415.jpg
+Laptop Model 755,2024,117681,Hyderabad,28-03-2024,04:34:12,9876000416,Good working condition electronic item.,electronics_416.jpg
+Monitor Model 490,2016,175689,Bangalore,16-09-2024,04:34:12,9876000417,Good working condition electronic item.,electronics_417.jpg
+Laptop Model 823,2019,43577,Delhi,16-07-2025,04:34:12,9876000418,Good working condition electronic item.,electronics_418.jpg
+Drone Model 871,2018,143654,Bangalore,15-01-2025,04:34:12,9876000419,Good working condition electronic item.,electronics_419.jpg
+Laptop Model 152,2022,134312,Chennai,28-04-2025,04:34:12,9876000420,Good working condition electronic item.,electronics_420.jpg
+VR Headset Model 539,2016,53966,Bangalore,27-10-2025,04:34:12,9876000421,Good working condition electronic item.,electronics_421.jpg
+External Hard Drive Model 141,2023,69825,Coimbatore,09-07-2025,04:34:12,9876000422,Good working condition electronic item.,electronics_422.jpg
+Tablet Model 597,2023,162921,Delhi,03-01-2024,04:34:12,9876000423,Good working condition electronic item.,electronics_423.jpg
+Monitor Model 953,2017,77706,Bangalore,21-04-2024,04:34:12,9876000424,Good working condition electronic item.,electronics_424.jpg
+Mobile Model 681,2021,18381,Trichy,26-09-2024,04:34:12,9876000425,Good working condition electronic item.,electronics_425.jpg
+External Hard Drive Model 505,2020,176093,Coimbatore,23-09-2025,04:34:12,9876000426,Good working condition electronic item.,electronics_426.jpg
+Laptop Model 330,2018,77575,Hyderabad,26-02-2024,04:34:12,9876000427,Good working condition electronic item.,electronics_427.jpg
+Drone Model 661,2018,141447,Madurai,29-07-2024,04:34:12,9876000428,Good working condition electronic item.,electronics_428.jpg
+Smart TV Model 875,2024,24350,Hyderabad,02-07-2025,04:34:12,9876000429,Good working condition electronic item.,electronics_429.jpg
+Mobile Model 559,2021,137541,Trichy,26-11-2024,04:34:12,9876000430,Good working condition electronic item.,electronics_430.jpg
+VR Headset Model 320,2023,34654,Coimbatore,14-05-2024,04:34:12,9876000431,Good working condition electronic item.,electronics_431.jpg
+Smartphone Model 195,2018,179254,Delhi,14-02-2025,04:34:12,9876000432,Good working condition electronic item.,electronics_432.jpg
+Smartphone Model 585,2017,15245,Hyderabad,24-07-2025,04:34:12,9876000433,Good working condition electronic item.,electronics_433.jpg
+Graphics Card Model 928,2023,61439,Bangalore,23-08-2025,04:34:12,9876000434,Good working condition electronic item.,electronics_434.jpg
+Smartwatch Model 717,2018,53738,Chennai,06-06-2024,04:34:12,9876000435,Good working condition electronic item.,electronics_435.jpg
+Mobile Model 452,2024,105314,Madurai,24-06-2024,04:34:12,9876000436,Good working condition electronic item.,electronics_436.jpg
+Bluetooth Speaker Model 612,2022,149820,Mumbai,01-11-2025,04:34:12,9876000437,Good working condition electronic item.,electronics_437.jpg
+VR Headset Model 553,2021,99051,Mumbai,07-12-2025,04:34:12,9876000438,Good working condition electronic item.,electronics_438.jpg
+Tablet Model 730,2017,70418,Coimbatore,01-06-2025,04:34:12,9876000439,Good working condition electronic item.,electronics_439.jpg
+Laptop Model 574,2022,95510,Coimbatore,08-01-2025,04:34:12,9876000440,Good working condition electronic item.,electronics_440.jpg
+Bluetooth Speaker Model 231,2017,63843,Madurai,20-05-2025,04:34:12,9876000441,Good working condition electronic item.,electronics_441.jpg
+Smartwatch Model 674,2016,177939,Trichy,02-02-2025,04:34:12,9876000442,Good working condition electronic item.,electronics_442.jpg
+Projector Model 982,2022,78009,Bangalore,11-12-2024,04:34:12,9876000443,Good working condition electronic item.,electronics_443.jpg
+Smartphone Model 870,2021,162155,Chennai,05-04-2025,04:34:12,9876000444,Good working condition electronic item.,electronics_444.jpg
+Bluetooth Speaker Model 697,2018,119225,Hyderabad,05-06-2024,04:34:12,9876000445,Good working condition electronic item.,electronics_445.jpg
+Bluetooth Speaker Model 622,2020,11346,Trichy,19-02-2024,04:34:12,9876000446,Good working condition electronic item.,electronics_446.jpg
+Home Theater Model 650,2020,118182,Hyderabad,04-06-2025,04:34:12,9876000447,Good working condition electronic item.,electronics_447.jpg
+Drone Model 647,2021,145082,Bangalore,26-02-2025,04:34:12,9876000448,Good working condition electronic item.,electronics_448.jpg
+Laptop Model 241,2016,93014,Hyderabad,05-02-2024,04:34:12,9876000449,Good working condition electronic item.,electronics_449.jpg
+Graphics Card Model 808,2022,56646,Chennai,17-09-2025,04:34:12,9876000450,Good working condition electronic item.,electronics_450.jpg
+Mobile Model 399,2021,114334,Coimbatore,04-04-2024,04:34:12,9876000451,Good working condition electronic item.,electronics_451.jpg
+Smartwatch Model 182,2019,98139,Trichy,16-08-2024,04:34:12,9876000452,Good working condition electronic item.,electronics_452.jpg
+Drone Model 798,2021,104410,Trichy,20-12-2023,04:34:12,9876000453,Good working condition electronic item.,electronics_453.jpg
+Graphics Card Model 107,2021,24244,Bangalore,17-03-2025,04:34:12,9876000454,Good working condition electronic item.,electronics_454.jpg
+Power Bank Model 893,2019,107860,Madurai,11-06-2025,04:34:12,9876000455,Good working condition electronic item.,electronics_455.jpg
+Processor Model 159,2023,67027,Chennai,27-07-2025,04:34:12,9876000456,Good working condition electronic item.,electronics_456.jpg
+VR Headset Model 384,2021,138214,Mumbai,26-09-2024,04:34:12,9876000457,Good working condition electronic item.,electronics_457.jpg
+Bluetooth Speaker Model 887,2020,15775,Delhi,23-04-2025,04:34:12,9876000458,Good working condition electronic item.,electronics_458.jpg
+VR Headset Model 497,2021,135982,Chennai,28-07-2024,04:34:12,9876000459,Good working condition electronic item.,electronics_459.jpg
+External Hard Drive Model 311,2019,115093,Delhi,25-09-2024,04:34:12,9876000460,Good working condition electronic item.,electronics_460.jpg
+DSLR Camera Model 109,2020,157978,Bangalore,19-12-2024,04:34:12,9876000461,Good working condition electronic item.,electronics_461.jpg
+Monitor Model 113,2021,74092,Madurai,20-05-2024,04:34:12,9876000462,Good working condition electronic item.,electronics_462.jpg
+Tablet Model 792,2016,178917,Mumbai,01-07-2025,04:34:12,9876000463,Good working condition electronic item.,electronics_463.jpg
+VR Headset Model 127,2019,147993,Hyderabad,13-10-2025,04:34:12,9876000464,Good working condition electronic item.,electronics_464.jpg
+DSLR Camera Model 978,2020,75561,Mumbai,07-11-2024,04:34:12,9876000465,Good working condition electronic item.,electronics_465.jpg
+Mobile Model 303,2024,7042,Mumbai,29-04-2025,04:34:12,9876000466,Good working condition electronic item.,electronics_466.jpg
+Mobile Model 915,2017,19548,Hyderabad,21-11-2024,04:34:12,9876000467,Good working condition electronic item.,electronics_467.jpg
+Smartphone Model 187,2016,128193,Madurai,10-08-2024,04:34:12,9876000468,Good working condition electronic item.,electronics_468.jpg
+Drone Model 286,2016,45340,Trichy,13-05-2024,04:34:12,9876000469,Good working condition electronic item.,electronics_469.jpg
+Smartwatch Model 739,2016,92820,Chennai,18-12-2023,04:34:12,9876000470,Good working condition electronic item.,electronics_470.jpg
+Laptop Model 362,2019,69845,Delhi,22-03-2024,04:34:12,9876000471,Good working condition electronic item.,electronics_471.jpg
+Smartphone Model 945,2024,98327,Trichy,04-08-2025,04:34:12,9876000472,Good working condition electronic item.,electronics_472.jpg
+Power Bank Model 189,2020,162145,Bangalore,26-12-2024,04:34:12,9876000473,Good working condition electronic item.,electronics_473.jpg
+Laptop Model 838,2021,89220,Mumbai,19-04-2025,04:34:12,9876000474,Good working condition electronic item.,electronics_474.jpg
+Laptop Model 950,2024,95693,Madurai,14-12-2023,04:34:12,9876000475,Good working condition electronic item.,electronics_475.jpg
+Laptop Model 163,2024,21235,Coimbatore,23-12-2023,04:34:12,9876000476,Good working condition electronic item.,electronics_476.jpg
+Mobile Model 760,2020,37198,Chennai,20-10-2025,04:34:12,9876000477,Good working condition electronic item.,electronics_477.jpg
+Graphics Card Model 500,2023,166427,Mumbai,26-10-2024,04:34:12,9876000478,Good working condition electronic item.,electronics_478.jpg
+Tablet Model 787,2023,45099,Madurai,28-03-2024,04:34:12,9876000479,Good working condition electronic item.,electronics_479.jpg
+Mobile Model 106,2017,86522,Madurai,26-01-2024,04:34:12,9876000480,Good working condition electronic item.,electronics_480.jpg
+Bluetooth Speaker Model 129,2016,175292,Trichy,09-06-2024,04:34:12,9876000481,Good working condition electronic item.,electronics_481.jpg
+Monitor Model 871,2024,21953,Madurai,30-05-2024,04:34:12,9876000482,Good working condition electronic item.,electronics_482.jpg
+Laptop Model 265,2024,143263,Mumbai,05-10-2024,04:34:12,9876000483,Good working condition electronic item.,electronics_483.jpg
+Smartphone Model 497,2020,36096,Delhi,29-05-2025,04:34:12,9876000484,Good working condition electronic item.,electronics_484.jpg
+Mobile Model 229,2017,128764,Trichy,10-11-2024,04:34:12,9876000485,Good working condition electronic item.,electronics_485.jpg
+Power Bank Model 242,2021,159962,Chennai,26-08-2024,04:34:12,9876000486,Good working condition electronic item.,electronics_486.jpg
+Smart TV Model 172,2019,57602,Madurai,02-03-2024,04:34:12,9876000487,Good working condition electronic item.,electronics_487.jpg
+DSLR Camera Model 290,2023,133655,Bangalore,01-04-2024,04:34:12,9876000488,Good working condition electronic item.,electronics_488.jpg
+Power Bank Model 369,2024,41199,Bangalore,10-12-2025,04:34:12,9876000489,Good working condition electronic item.,electronics_489.jpg
+Tablet Model 712,2022,155872,Madurai,06-03-2024,04:34:12,9876000490,Good working condition electronic item.,electronics_490.jpg
+Motherboard Model 459,2023,84219,Madurai,08-10-2024,04:34:12,9876000491,Good working condition electronic item.,electronics_491.jpg
+External Hard Drive Model 632,2018,16364,Madurai,21-03-2024,04:34:12,9876000492,Good working condition electronic item.,electronics_492.jpg
+Mobile Model 788,2016,107543,Coimbatore,13-07-2024,04:34:12,9876000493,Good working condition electronic item.,electronics_493.jpg
+Monitor Model 624,2023,103277,Delhi,25-07-2024,04:34:12,9876000494,Good working condition electronic item.,electronics_494.jpg
+Laptop Model 860,2024,20714,Bangalore,13-08-2024,04:34:12,9876000495,Good working condition electronic item.,electronics_495.jpg
+Mobile Model 459,2022,170926,Trichy,18-10-2024,04:34:12,9876000496,Good working condition electronic item.,electronics_496.jpg
+Home Theater Model 618,2017,56892,Chennai,28-11-2024,04:34:12,9876000497,Good working condition electronic item.,electronics_497.jpg
+Processor Model 432,2022,48376,Coimbatore,21-06-2025,04:34:12,9876000498,Good working condition electronic item.,electronics_498.jpg
+Graphics Card Model 999,2016,132463,Coimbatore,19-10-2024,04:34:12,9876000499,Good working condition electronic item.,electronics_499.jpg
+Wireless Earbuds Model 606,2020,42157,Chennai,21-07-2024,04:34:12,9876000500,Good working condition electronic item.,electronics_500.jpg

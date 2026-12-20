@@ -1,0 +1,25 @@
+algorithms with their accuracy :
+
+Existing Algorithm : Logistic algorithm = 82
+
+proposed Algorithm : 
+
+  1. decision tree : 86
+  
+  2. random forest : 87
+
+  3. SVM : 87
+ 
+  4. XGBoost : 90
+
+
+
+overall report with comparisons :
+
+title 1 : Logistic algorithm 82% vs decision tree 86%
+
+title 2 : Logistic algorithm 82% vs random forest 87%
+
+title 3 : Logistic algorithm 82% vs SVM 87%
+
+title 4 : Logistic algorithm 82% vs XGBoost 90%
