@@ -1,4 +1,5 @@
 import { useRef, useState, type ChangeEvent, type DragEvent, type FormEvent } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { Upload, Search as SearchIcon, RotateCcw, Sparkles, RefreshCw, History } from 'lucide-react';
 import { auctionService } from '../../services';
 import type { AuctionItem } from '../../types';
@@ -38,6 +39,7 @@ export function SearchPage() {
   const fileInputRef = useRef<HTMLInputElement>(null);
   const { user } = useAuth();
   const { showToast } = useToast();
+  const navigate = useNavigate();
 
   const saveHistory = (q: string) => {
     const next = [q, ...history.filter((h) => h !== q)].slice(0, 5);
@@ -201,11 +203,20 @@ export function SearchPage() {
             MobileNetV2 visual classification or natural-language auction search
           </p>
         </div>
-        {viewMode === 'results' && (
-          <Button variant="secondary" size="sm" onClick={resetSearch}>
-            <RotateCcw className="h-4 w-4" /> Search Another
-          </Button>
-        )}
+        <div className="flex items-center gap-2">
+          {viewMode === 'results' && (
+            <Button variant="secondary" size="sm" onClick={resetSearch}>
+              <RotateCcw className="h-4 w-4" /> Search Another
+            </Button>
+          )}
+          <button
+            type="button"
+            onClick={() => navigate('/premium')}
+            className="px-3.5 py-1.5 rounded-full bg-[#1F1C14] border border-[#D4AF37] text-[#D4AF37] text-xs font-bold hover:bg-[#2A251A] transition-colors"
+          >
+            Premium
+          </button>
+        </div>
       </div>
 
       {viewMode === 'input' ? (

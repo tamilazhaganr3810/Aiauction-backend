@@ -35,6 +35,9 @@ const NotificationsPage = lazy(() =>
 );
 const FeedbackPage = lazy(() => import('../pages/user/FeedbackPage').then((m) => ({ default: m.FeedbackPage })));
 const ProfilePage = lazy(() => import('../pages/user/ProfilePage').then((m) => ({ default: m.ProfilePage })));
+const SubscriptionPage = lazy(() =>
+  import('../pages/user/SubscriptionPage').then((m) => ({ default: m.SubscriptionPage }))
+);
 
 const AdminDashboardPage = lazy(() =>
   import('../pages/admin/AdminDashboardPage').then((m) => ({ default: m.AdminDashboardPage }))
@@ -166,6 +169,14 @@ export function AppRouter() {
             element={
               <RequireRole role="any">
                 <AuctionDetailsPage />
+              </RequireRole>
+            }
+          />
+          <Route
+            path="/premium"
+            element={
+              <RequireRole role="any">
+                <SubscriptionPage />
               </RequireRole>
             }
           />
