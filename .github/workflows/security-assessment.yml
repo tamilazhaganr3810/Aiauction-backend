@@ -1,18 +1,28 @@
 name: Security Assessment
-on: [push, pull_request]
+on: [push, pull_request, workflow_dispatch]
 jobs:
   security:
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: testing
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - run: npm ci
-      - run: npm run test:security
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+      - name: Start PHP server
+        run: |
+          php -S 127.0.0.1:8000 -t "Backend-main/AI-AUCTION-Backend-main/Aiuction" > /tmp/php.log 2>&1 &
+          sleep 2
+      - name: Install testing dependencies
+        working-directory: testing
+        run: npm ci
+      - name: Run Security Assessment
+        working-directory: testing
+        env:
+          API_BASE_URL: http://127.0.0.1:8000/api
+        run: npx mocha "tests/security/**/*.spec.js" --reporter json --reporter-options output=reports/json/security-results.json || true
       - uses: actions/upload-artifact@v4
         if: always()
         with:

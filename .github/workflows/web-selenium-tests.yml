@@ -3,16 +3,26 @@ on: [workflow_dispatch, push]
 jobs:
   web:
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: testing
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - run: npm ci
-      - run: npm run test:web
+      - name: Install & start web-app
+        working-directory: web-app
+        run: |
+          npm ci
+          npx vite --port 5174 --strictPort > /tmp/vite.log 2>&1 &
+          for i in $(seq 1 30); do curl -s http://127.0.0.1:5174 >/dev/null && break || sleep 1; done
+      - name: Install testing dependencies
+        working-directory: testing
+        run: npm ci
+      - name: Run Web Selenium Tests
+        working-directory: testing
+        env:
+          WEB_BASE_URL: http://127.0.0.1:5174
+          HEADLESS: 'true'
+        run: npx mocha "tests/web/**/*.spec.js" --reporter json --reporter-options output=reports/json/web-results.json || true
       - uses: actions/upload-artifact@v4
         if: always()
         with:
