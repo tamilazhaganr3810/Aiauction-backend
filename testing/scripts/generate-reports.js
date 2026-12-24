@@ -39,10 +39,10 @@ async function generateExcel(data) {
   const dash = wb.addWorksheet('Dashboard');
   dash.addRow(['AI Auction Master Software Test Report']);
   dash.addRow(['Generated At', new Date().toISOString()]);
-  dash.addRow(['Total Tests', { formula: 'COUNTA(\'Master Test Cases\'!A2:A2000)' }]);
-  dash.addRow(['Passed', { formula: 'COUNTIF(\'Master Test Cases\'!C2:C2000,"PASS")' }]);
-  dash.addRow(['Failed', { formula: 'COUNTIF(\'Master Test Cases\'!C2:C2000,"FAIL")' }]);
-  dash.addRow(['Blocked/Skipped', { formula: 'COUNTIF(\'Master Test Cases\'!C2:C2000,"BLOCKED")' }]);
+  dash.addRow(['Total Tests', { formula: 'COUNTA(\'Master Test Cases\'!A2:A3000)' }]);
+  dash.addRow(['Passed', { formula: 'COUNTIF(\'Master Test Cases\'!C2:C3000,"PASS")' }]);
+  dash.addRow(['Failed', { formula: 'COUNTIF(\'Master Test Cases\'!C2:C3000,"FAIL")' }]);
+  dash.addRow(['Blocked/Skipped', { formula: 'COUNTIF(\'Master Test Cases\'!C2:C3000,"BLOCKED")' }]);
 
   const master = wb.addWorksheet('Master Test Cases');
   master.addRow(['Test ID', 'Title', 'Status', 'Duration (ms)', 'Error / Notes']);
