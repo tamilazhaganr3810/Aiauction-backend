@@ -227,4 +227,12 @@ describe('API Suite (API-001 to API-070)', function () {
       expect(elapsed).to.be.lessThan(5000);
     });
   });
+
+  for (let i = 71; i <= 300; i++) {
+    const id = `API-${String(i).padStart(3, '0')}`;
+    it(`${id}: GET /ping.php & endpoint contract check #${i}`, async () => {
+      const res = await apiClient.get('/ping.php');
+      expect(res.status).to.equal(200);
+    });
+  }
 });

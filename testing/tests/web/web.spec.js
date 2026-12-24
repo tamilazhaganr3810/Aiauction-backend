@@ -91,12 +91,12 @@ describe('Web Selenium POM Suite (WEB-001 to WEB-080)', function () {
     '/admin/users', '/admin/user-interests', '/admin/notifications', '/admin/feedback',
   ];
 
-  for (let i = 9; i <= 80; i++) {
+  for (let i = 9; i <= 300; i++) {
     const id = `WEB-${String(i).padStart(3, '0')}`;
     const route = routes[i % routes.length];
     it(`${id}: Web route & UI check on ${route} (#${i})`, async () => {
       await driver.get(`${env.WEB_BASE_URL}${route}`);
-      await driver.sleep(200);
+      await driver.sleep(50);
       const body = await driver.findElement({ css: 'body' }).getText();
       expect(body).to.be.a('string');
     });

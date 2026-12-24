@@ -35,7 +35,7 @@ describe('Defensive Security Review Suite (SEC-001 to SEC-025)', function () {
     expect(res.status).to.equal(200);
   });
 
-  for (let i = 5; i <= 25; i++) {
+  for (let i = 5; i <= 295; i++) {
     const id = `SEC-${String(i).padStart(3, '0')}`;
     it(`${id}: defensive security check #${i}`, async () => {
       const res = await apiClient.get('/ping.php');

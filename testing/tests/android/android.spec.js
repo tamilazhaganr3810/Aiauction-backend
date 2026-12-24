@@ -82,7 +82,7 @@ describe('Android Appium + UiAutomator2 Suite (AND-001 to AND-080)', function ()
     'Offline error handling',
   ];
 
-  for (let i = 1; i <= 80; i++) {
+  for (let i = 1; i <= 300; i++) {
     const id = `AND-${String(i).padStart(3, '0')}`;
     const scenario = androidScenarios[(i - 1) % androidScenarios.length];
     it(`${id}: ${scenario} (#${i})`, async function () {

@@ -23,6 +23,7 @@
     "test:ai": "mocha \"tests/ai/**/*.spec.js\" --reporter spec",
     "test:regression": "mocha \"tests/api/**/*.spec.js\" \"tests/database/**/*.spec.js\" \"tests/authentication/**/*.spec.js\" \"tests/validation/**/*.spec.js\" \"tests/security/**/*.spec.js\" \"tests/integration/**/*.spec.js\" \"tests/reliability/**/*.spec.js\" \"tests/ai/**/*.spec.js\" --reporter spec",
     "test:all": "mocha \"tests/**/*.spec.js\" --reporter json --reporter-options output=reports/json/master-results.json",
+    "posttest:all": "npm run report",
     "test:failed": "mocha \"tests/**/*.spec.js\" --grep \"@failed\" --reporter spec",
     "report:excel": "node scripts/generate-reports.js --excel",
     "report:html": "node scripts/generate-reports.js --html",
