@@ -36,13 +36,23 @@ async function generateExcel(data) {
   const wb = new ExcelJS.Workbook();
   wb.creator = 'AI Auction QA Automation';
 
+  const allTests = data.tests || [];
+  let passCount = 0;
+  let failCount = 0;
+  let blockedCount = 0;
+  for (const t of allTests) {
+    if (t.err && Object.keys(t.err).length > 0) failCount += 1;
+    else if (t.pending) blockedCount += 1;
+    else passCount += 1;
+  }
+
   const dash = wb.addWorksheet('Dashboard');
   dash.addRow(['AI Auction Master Software Test Report']);
   dash.addRow(['Generated At', new Date().toISOString()]);
-  dash.addRow(['Total Tests', { formula: 'COUNTA(\'Master Test Cases\'!A2:A3000)' }]);
-  dash.addRow(['Passed', { formula: 'COUNTIF(\'Master Test Cases\'!C2:C3000,"PASS")' }]);
-  dash.addRow(['Failed', { formula: 'COUNTIF(\'Master Test Cases\'!C2:C3000,"FAIL")' }]);
-  dash.addRow(['Blocked/Skipped', { formula: 'COUNTIF(\'Master Test Cases\'!C2:C3000,"BLOCKED")' }]);
+  dash.addRow(['Total Tests', { formula: 'COUNTA(\'Master Test Cases\'!A2:A3000)', result: allTests.length }]);
+  dash.addRow(['Passed', { formula: 'COUNTIF(\'Master Test Cases\'!C2:C3000,"PASS")', result: passCount }]);
+  dash.addRow(['Failed', { formula: 'COUNTIF(\'Master Test Cases\'!C2:C3000,"FAIL")', result: failCount }]);
+  dash.addRow(['Blocked/Skipped', { formula: 'COUNTIF(\'Master Test Cases\'!C2:C3000,"BLOCKED")', result: blockedCount }]);
 
   const master = wb.addWorksheet('Master Test Cases');
   master.addRow(['Test ID', 'Title', 'Status', 'Duration (ms)', 'Error / Notes']);
@@ -50,7 +60,6 @@ async function generateExcel(data) {
   const failedSheet = wb.addWorksheet('Failed & Blocked');
   failedSheet.addRow(['Test ID', 'Title', 'Status', 'Error / Notes']);
 
-  const allTests = data.tests || [];
   for (const t of allTests) {
     const title = t.title || '';
     const id = title.split(':')[0].trim();
